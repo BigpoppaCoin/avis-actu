@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Se faire son propre avis sur l’actu</title>
+  <meta name="description" content="Des réflexes simples et des petits exercices pour vérifier une info par soi-même. Page gratuite, neutre, sans publicité ni suivi.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="masthead">
+    <div class="masthead-bar">
+      <div class="masthead-inner">
+        <p class="site-name"><a href="#intro">Se faire son propre avis sur l’actu</a></p>
+        <nav aria-label="Sommaire de la page">
+          <ul class="toc">
+            <li><a href="#reflexes">Les 7 réflexes</a></li>
+            <li><a href="#exercice">Exercice</a></li>
+            <li><a href="#angles">Plusieurs angles</a></li>
+            <li><a href="#outils">Outils</a></li>
+            <li><a href="#apres">Et après ?</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <!-- Bandeau « À retenir » : les 7 réflexes de vérification (aucune actualité). Défile seulement avec JavaScript, avec bouton pause. -->
+    <div class="ticker" role="group" aria-label="À retenir : les 7 réflexes">
+      <div class="ticker-inner">
+        <p class="ticker-label">À retenir</p>
+        <div class="ticker-viewport" id="ticker-viewport">
+          <div class="ticker-track" id="ticker-track">
+            <ul class="ticker-list">
+              <li><a href="#reflexe-1">Qui parle, et qui paie ?</a></li>
+              <li><a href="#reflexe-2">De quand date l’info ?</a></li>
+              <li><a href="#reflexe-3">D’où viennent les chiffres ?</a></li>
+              <li><a href="#reflexe-4">Le titre joue-t-il sur l’émotion ?</a></li>
+              <li><a href="#reflexe-5">Qu’est-ce qui manque ?</a></li>
+              <li><a href="#reflexe-6">Vérifier ailleurs</a></li>
+              <li><a href="#reflexe-7">Fait, opinion ou pub ?</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- 1. INTRODUCTION -->
+    <section id="intro" class="hero" aria-labelledby="titre-intro">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-title">
+            <p class="rubrique">Mode d’emploi</p>
+            <h1 id="titre-intro">Se faire son propre avis sur l’actu</h1>
+          </div>
+
+          <div class="hero-text">
+            <p class="lead">On travaille dur. Le soir, on est fatigué, et l’actu arrive de partout : télé, téléphone, réseaux sociaux.</p>
+            <p>Dans ces moments-là, il est facile de reprendre l’avis du dernier titre qu’on a lu. C’est une question de temps et d’énergie.</p>
+            <p class="highlight"><strong>5 minutes pour un premier réflexe.</strong> Cette page ne te dit pas quoi penser. Elle te donne des outils pour vérifier par toi-même.</p>
+            <p class="note"><span class="tag">À savoir</span> Tous les titres, phrases et chiffres cités dans les exemples de cette page sont <strong>inventés</strong>. Ils servent seulement à illustrer.</p>
+          </div>
+
+          <figure class="photo photo-landscape intro-photo">
+            <div class="photo-frame cadre-photo cadre-vide" aria-hidden="true"></div>
+            <figcaption class="photo-a-venir">Photo à venir : quelqu’un lit le journal au café, le matin.</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LES 7 RÉFLEXES -->
+    <section id="reflexes" class="band" aria-labelledby="titre-reflexes">
+      <div class="wrap">
+        <p class="kicker" aria-hidden="true">01</p>
+        <h2 id="titre-reflexes">Les 7 réflexes</h2>
+        <p>Pas besoin de tout appliquer à chaque fois. Choisis-en un ou deux, et sers-t’en quand une info te marque.</p>
+
+        <ol class="reflexes">
+          <li class="card" id="reflexe-1">
+            <h3>Qui parle, et qui paie ?</h3>
+            <p>Qui est l’auteur ? Un journaliste, une entreprise, un particulier, un compte sans nom ? Et derrière lui, qui possède le média, ou qui a financé l’étude ou le sondage dont on parle ?</p>
+            <p>Certaines pubs se présentent comme des articles : on les appelle « contenu sponsorisé », « partenariat » ou « publi-rédactionnel ». Une mention, souvent en petit, l’indique.</p>
+            <p>Toute source a des intérêts : un média, un gouvernement, un influenceur, une association. Ça ne rend pas l’info fausse, mais ça aide à comprendre pourquoi elle est présentée ainsi.</p>
+            <div class="example example--pull">
+              <blockquote>
+                <p class="example-label"><span class="label-fictif">Exemple fictif</span></p>
+                <p>« Les experts sont unanimes : ce complément change la vie »</p><p class="example-meta">— publié sur la page d’une boutique qui vend ce complément</p></blockquote>
+              <p class="example-why"><strong>Le réflexe :</strong> l’auteur vend le produit dont il parle. Les « experts » ne sont pas nommés. Ça mérite de chercher ailleurs.</p>
+            </div>
+            <div class="example example--clip">
+              <blockquote>
+                <p class="example-label"><span class="label-fictif">Exemple fictif</span></p>
+                <p>« Une étude révèle que 8 parents sur 10 choisissent cette marque de couches »</p><p class="example-meta">— en petit, en bas de page : « Étude réalisée pour le compte de la marque »</p></blockquote>
+              <p class="example-why"><strong>Le réflexe :</strong> l’étude a été commandée par la marque concernée. Ça ne prouve pas que le chiffre est faux, mais on peut chercher une autre étude, indépendante.</p>
+            </div>
+          </li>
+
+          <li class="card" id="reflexe-2">
+            <h3>De quand date l’info ?</h3>
+            <p>Une vieille photo ou un ancien article peut revenir comme s’il était nouveau. Cherche la date de publication, et la date de l’événement lui-même.</p>
+            <div class="example example--rule">
+              <blockquote>
+                <p class="example-label"><span class="label-fictif">Exemple fictif</span></p>
+                <p>« Inondations : la rue principale sous l’eau »</p><p class="example-meta">— titre accompagné d’une photo</p></blockquote>
+              <p class="example-why"><strong>Le réflexe :</strong> la photo peut dater de plusieurs années et montrer un autre endroit. Une recherche d’image inversée (voir <a href="#outils">les outils</a>) aide à le savoir.</p>
+            </div>
+          </li>
+
+          <li class="card" id="reflexe-3">
+            <h3>D’où viennent les chiffres ?</h3>
+            <p>Un chiffre donne une impression de sérieux. Mais il faut savoir qui l’a produit, comment, et sur quelle période.</p>
+            <div class="example example--une">
+              <blockquote>
+                <p class="example-label"><span class="label-fictif">Exemple fictif</span></p>
+                <p>« 9 personnes sur 10 adorent ce nouveau service »</p></blockquote>
+              <p class="example-why"><strong>Le réflexe :</strong> combien de personnes ont été interrogées ? Qui a posé la question, et comment ? Sans ces précisions, le chiffre ne dit pas grand-chose.</p>
+            </div>
+          </li>
+
+          <li class="card" id="reflexe-4">
+            <h3>Le titre joue-t-il sur l’émotion ou l’urgence ?</h3>
+            <p>Des mots comme « choc », « scandale », « urgent », « hallucinant » poussent à réagir vite : cliquer, partager, s’énerver. Prends une seconde avant.</p>
+            <div class="example example--box">
+              <blockquote>
+                <p class="example-label"><span class="label-fictif">Exemple fictif</span></p>
+                <p>« CHOC : ce qui arrive à vos courses va vous mettre en colère »</p></blockquote>
+              <p class="example-why"><strong>Le réflexe :</strong> le titre parle de ta colère, mais ne dit pas ce qui se passe. Lis l’article avant de réagir ou de partager.</p>
+            </div>
+          </li>
+
+          <li class="card" id="reflexe-5">
+            <h3>Qu’est-ce qui manque ?</h3>
+            <p>Une info peut être vraie et quand même incomplète. Demande-toi : qu’est-ce qu’on ne me dit pas ? Quel autre point de vue existe ?</p>
+            <div class="example example--clip">
+              <blockquote>
+                <p class="example-label"><span class="label-fictif">Exemple fictif</span></p>
+                <p>« La médiathèque fait le plein : la fréquentation a doublé »</p></blockquote>
+              <p class="example-why"><strong>Le réflexe :</strong> doublé par rapport à quand ? Au mois dernier, à l’an dernier, à une période de fermeture ? Le point de comparaison change tout.</p>
+            </div>
+          </li>
+
+          <li class="card" id="reflexe-6">
+            <h3>Vérifier ailleurs</h3>
+            <p>Cherche la même nouvelle dans d’autres sources, de sensibilités différentes, ou à la source d’origine (un document, un communiqué, une étude). Si les versions ne concordent pas, regarde ce qui change.</p>
+            <div class="example example--rule">
+              <blockquote>
+                <p class="example-label"><span class="label-fictif">Exemple fictif</span></p>
+                <p>« Le marché du samedi va déménager »</p></blockquote>
+              <p class="example-why"><strong>Le réflexe :</strong> est-ce écrit ailleurs ? Le site de la mairie ou un avis officiel le confirme-t-il ? Une info reprise par une seule source demande plus de prudence.</p>
+            </div>
+          </li>
+
+          <li class="card" id="reflexe-7">
+            <h3>Fait, opinion ou pub ?</h3>
+            <p>Un <strong>fait</strong>, c’est quelque chose qu’on peut vérifier (une date, un prix, un horaire) : il peut s’avérer vrai ou faux. Une <strong>opinion</strong> est un avis, un jugement : on peut la partager ou non, mais on ne peut pas la prouver. Une <strong>pub</strong> cherche à te faire acheter, t’inscrire ou cliquer, même quand elle ressemble à un article ou à un avis.</p>
+            <div class="example example--pull">
+              <blockquote>
+                <p class="example-label"><span class="label-fictif">Exemple fictif</span></p>
+                <p>« La meilleure baguette de la région, à découvrir dans notre boulangerie »</p></blockquote>
+              <p class="example-why"><strong>Le réflexe :</strong> « la meilleure » est un avis, et la phrase invite à venir acheter : c’est une pub. L’exercice juste en dessous propose des cas moins évidents.</p>
+            </div>
+          </li>
+        </ol>
+        <aside class="rail" aria-label="Illustration">
+          <figure class="photo photo-portrait reflexes-photo">
+            <div class="photo-frame cadre-photo cadre-vide" aria-hidden="true"></div>
+            <figcaption class="photo-a-venir">Photo à venir : un kiosque à journaux, plusieurs unes côte à côte.</figcaption>
+          </figure>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. EXERCICE -->
+    <section id="exercice" class="band" aria-labelledby="titre-exercice">
+      <div class="wrap">
+        <p class="kicker" aria-hidden="true">02</p>
+        <h2 id="titre-exercice">Exercice : fait, opinion ou pub ?</h2>
+        <p>Certaines phrases sont piégeuses : une pub peut ressembler à un article, une opinion peut se présenter comme une évidence. Rappel : un fait est quelque chose qu’on peut vérifier, et il peut s’avérer vrai ou faux. Lis chaque phrase et choisis une réponse. L’explication s’affiche ensuite. À la fin, un bilan récapitule tes réponses.</p>
+        <p class="note"><span class="tag tag-fictif">Phrases fictives</span> Toutes les phrases de cet exercice sont inventées.</p>
+
+        <p id="quiz-progress" class="progress" aria-live="polite">Question 1 sur 8</p>
+
+        <div id="quiz" class="quiz">
+          <noscript><p>Cet exercice a besoin de JavaScript pour fonctionner. Tu peux quand même lire les 7 réflexes ci-dessus.</p></noscript>
+        </div>
+        <aside class="rail" aria-label="Rappel : fait, opinion, pub">
+          <div class="rail-sticky">
+            <p class="rail-title">Rappel</p>
+            <dl class="rail-defs">
+              <dt>Fait</dt><dd>Quelque chose qu’on peut vérifier : une date, un prix, un horaire. Il peut s’avérer vrai ou faux.</dd>
+              <dt>Opinion</dt><dd>Un avis, un jugement. On peut la partager ou non, mais on ne peut pas la prouver.</dd>
+              <dt>Pub</dt><dd>Cherche à te faire acheter, t’inscrire ou cliquer, même quand elle ressemble à un article.</dd>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. UNE INFO, PLUSIEURS ANGLES -->
+    <section id="angles" aria-labelledby="titre-angles">
+      <div class="wrap">
+        <p class="kicker" aria-hidden="true">03</p>
+        <h2 id="titre-angles">Une info, plusieurs angles</h2>
+        <p>Un même fait peut être raconté de plusieurs façons. Le choix des mots peut donner envie de s’inquiéter, de se rassurer, ou simplement de cliquer. Voici un fait inventé, présenté de quatre manières.</p>
+
+        <div class="fact-box">
+          <p class="example-label"><span class="tag tag-fictif">Fait fictif</span></p>
+          <p class="fact-text">Dans la ville imaginaire de Clairval, le prix d’une baguette tradition passe de 1,20 € à 1,30 € le 1<sup>er</sup> mars. Soit 10 centimes de plus, environ 8 %.</p>
+        </div>
+
+        <fieldset class="angle-choices">
+          <legend>Choisis un titre pour voir comment il présente ce fait :</legend>
+          <div class="angle-buttons" id="angle-buttons"></div>
+        </fieldset>
+
+        <div id="angle-result" class="angle-result" aria-live="polite"></div>
+        <noscript><p>Cette démonstration a besoin de JavaScript. Le fait fictif ci-dessus reste lisible.</p></noscript>
+
+        <p class="after-demo">Aucun de ces titres n’est forcément « faux ». Mais chacun te pousse un peu dans une direction. <strong>Repérer l’angle, c’est garder la liberté de choisir le tien.</strong></p>
+        <aside class="rail" aria-label="Note sur les angles">
+          <p class="rail-quote">Repérer l’angle, c’est garder la liberté de choisir le tien.</p>
+          <figure class="photo photo-square angles-photo">
+            <div class="photo-frame cadre-photo cadre-vide" aria-hidden="true"></div>
+            <figcaption class="photo-a-venir">Photo à venir : gros plan sur des titres de journaux.</figcaption>
+          </figure>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5. OUTILS -->
+    <section id="outils" class="band" aria-labelledby="titre-outils">
+      <div class="wrap">
+        <p class="kicker" aria-hidden="true">04</p>
+        <h2 id="titre-outils">Des outils pour vérifier par toi-même</h2>
+        <p>Les liens s’ouvrent dans un nouvel onglet. Aucun de ces sites n’est une référence absolue : chacun peut être recoupé avec un autre.</p>
+
+        <h3 id="outils-source">1. Remonter à la source</h3>
+        <p>Le plus sûr est souvent de lire le document d’origine, plutôt que ce qu’on en dit.</p>
+        <ul class="tools">
+          <li class="card">
+            <h4><a href="https://www.legifrance.gouv.fr/" target="_blank" rel="noopener noreferrer">Légifrance <span class="ext">(site externe)</span></a></h4>
+            <p>Le service public de diffusion du droit. On y lit le texte d’une loi, tel qu’il est écrit.</p>
+          </li>
+          <li class="card">
+            <h4><a href="https://www.insee.fr/" target="_blank" rel="noopener noreferrer">Insee <span class="ext">(site externe)</span></a></h4>
+            <p>L’institut national de la statistique. Pour un chiffre officiel (chômage, prix, population…), on peut y retrouver le chiffre d’origine et lire comment il a été calculé.</p>
+          </li>
+          <li class="card">
+            <h4><a href="https://www.data.gouv.fr/" target="_blank" rel="noopener noreferrer">data.gouv.fr <span class="ext">(site externe)</span></a></h4>
+            <p>La plateforme des données publiques françaises : des jeux de données publiés par des administrations et d’autres organismes.</p>
+          </li>
+          <li class="card">
+            <h4><a href="https://www.assemblee-nationale.fr/" target="_blank" rel="noopener noreferrer">Assemblée nationale <span class="ext">(site externe)</span></a> · <a href="https://www.senat.fr/" target="_blank" rel="noopener noreferrer">Sénat <span class="ext">(site externe)</span></a></h4>
+            <p>Pour savoir ce qui a réellement été voté et, pour les scrutins publics, par qui : comptes rendus des débats, textes et résultats des votes (scrutins).</p>
+          </li>
+          <li class="card">
+            <h4>Le document d’origine</h4>
+            <p>Le communiqué, l’étude ou le rapport cité dans l’article. S’il est mentionné, cherche-le et lis-le toi-même.</p>
+          </li>
+          <li class="card">
+            <h4>Un média d’une autre sensibilité</h4>
+            <p>Lis la même info dans un média d’une autre sensibilité que d’habitude. Regarde ce qui change : les mots choisis, ce qui est mis en avant, ce qui est absent.</p>
+          </li>
+        </ul>
+
+        <h3 id="outils-comparer">2. Comparer plusieurs médias</h3>
+        <ul class="tools">
+          <li class="card">
+            <h4><a href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google Actualités <span class="ext">(site externe)</span></a></h4>
+            <p>Regroupe des articles de nombreux médias. Sous un article, cherche l’option qui montre d’autres sources sur le même sujet.</p>
+          </li>
+          <li class="card">
+            <h4><a href="https://www.clemi.fr/" target="_blank" rel="noopener noreferrer">CLEMI <span class="ext">(site externe)</span></a></h4>
+            <p>Le centre pour l’éducation aux médias et à l’information. Pour être transparent : c’est un service de Réseau Canopé, opérateur du ministère de l’Éducation nationale. Il propose des ressources pour comprendre comment se fabrique l’info, dont des <a href="https://www.clemi.fr/familles" target="_blank" rel="noopener noreferrer">activités en famille <span class="ext">(site externe)</span></a>.</p>
+          </li>
+          <li class="card">
+            <h4>Recherche d’image inversée</h4>
+            <p>Pour retrouver où et quand une image a déjà été publiée, et savoir si elle est ancienne ou sortie de son contexte.</p>
+            <p><a href="https://lens.google/" target="_blank" rel="noopener noreferrer">Google Lens <span class="ext">(site externe)</span></a> · <a href="https://images.google.com/" target="_blank" rel="noopener noreferrer">Google Images <span class="ext">(site externe)</span></a></p>
+          </li>
+        </ul>
+
+        <h3 id="outils-rubriques">3. Quelques exemples de rubriques de vérification</h3>
+        <p>Des médias ont des rubriques qui vérifient des affirmations qui circulent. Ce sont des exemples, pas des références.</p>
+        <ul class="tools">
+          <li class="card">
+            <h4><a href="https://factuel.afp.com/" target="_blank" rel="noopener noreferrer">AFP Factuel <span class="ext">(site externe)</span></a></h4>
+            <p>La rubrique de vérification de l’Agence France-Presse (AFP), une agence de presse.</p>
+          </li>
+          <li class="card">
+            <h4><a href="https://www.lemonde.fr/verification/" target="_blank" rel="noopener noreferrer">Les Décodeurs du <em>Monde</em> <span class="ext">(site externe)</span></a></h4>
+            <p>La rubrique de vérification du journal <em>Le Monde</em>. Certains articles sont réservés aux abonnés.</p>
+          </li>
+          <li class="card">
+            <h4><a href="https://www.liberation.fr/checknews/" target="_blank" rel="noopener noreferrer">CheckNews de <em>Libération</em> <span class="ext">(site externe)</span></a></h4>
+            <p>Le service de vérification de <em>Libération</em>, où les lecteurs peuvent poser leurs questions.</p>
+          </li>
+          <li class="card">
+            <h4><a href="https://www.franceinfo.fr/vrai-ou-fake/" target="_blank" rel="noopener noreferrer">Vrai ou faux (franceinfo) <span class="ext">(site externe)</span></a></h4>
+            <p>La plateforme de vérification de l’audiovisuel public.</p>
+          </li>
+        </ul>
+        <p class="note"><span class="tag">Bon à savoir</span> Ces rubriques sont elles aussi des médias, avec leurs propres choix et leurs propres méthodes. Leurs conclusions peuvent être vérifiées, comme n’importe quelle autre source. Regarde surtout les documents et les preuves qu’elles citent.</p>
+
+        <details class="more">
+          <summary>Pour aller plus loin (en anglais)</summary>
+          <ul class="tools">
+            <li class="card">
+              <h4><a href="https://ground.news/" target="_blank" rel="noopener noreferrer">Ground News <span class="ext">(site externe)</span></a></h4>
+              <p>Rassemble dans une même page les articles de différents médias sur un même événement, avec des indications sur leur orientation. Plutôt tourné vers l’actualité internationale.</p>
+            </li>
+            <li class="card">
+              <h4><a href="https://www.allsides.com/media-bias" target="_blank" rel="noopener noreferrer">AllSides <span class="ext">(site externe)</span></a></h4>
+              <p>Classe des médias selon leur orientation politique, surtout des médias américains.</p>
+            </li>
+            <li class="card">
+              <h4><a href="https://tineye.com/" target="_blank" rel="noopener noreferrer">TinEye <span class="ext">(site externe)</span></a></h4>
+              <p>Recherche d’image inversée.</p>
+            </li>
+            <li class="card">
+              <h4><a href="https://web.archive.org/" target="_blank" rel="noopener noreferrer">Wayback Machine <span class="ext">(site externe)</span></a></h4>
+              <p>Archive des copies d’anciennes pages web. Utile pour voir ce qu’une page disait avant d’être modifiée ou supprimée.</p>
+            </li>
+          </ul>
+        </details>
+        <aside class="rail" aria-label="Repères : les outils">
+          <div class="rail-sticky">
+            <p class="rail-title">Dans l’ordre</p>
+            <ol class="rail-index">
+              <li><a href="#outils-source">Remonter à la source</a></li>
+              <li><a href="#outils-comparer">Comparer plusieurs médias</a></li>
+              <li><a href="#outils-rubriques">Rubriques de vérification</a></li>
+            </ol>
+            <p class="rail-aside">Aucun de ces sites n’est une référence absolue.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 6. ET APRÈS -->
+    <section id="apres" aria-labelledby="titre-apres">
+      <div class="wrap">
+        <p class="kicker" aria-hidden="true">05</p>
+        <h2 id="titre-apres">Et après ?</h2>
+        <ul class="apres">
+          <li class="card">
+            <h3>Parle-en autour de toi</h3>
+            <p>Avec ta famille, tes collègues, tes voisins. Écouter un avis différent du tien aide à voir ce qu’on n’avait pas remarqué. Pas besoin d’être d’accord pour discuter.</p>
+          </li>
+          <li class="card">
+            <h3>Fais des pauses</h3>
+            <p>Suivre l’actu en continu fatigue. Couper les notifications, ou choisir un moment dans la journée pour s’informer, ça fait du bien.</p>
+          </li>
+          <li class="card">
+            <h3>Pas besoin d’avoir un avis sur tout</h3>
+            <p>Dire « je ne sais pas encore » ou « je veux en savoir plus avant de me prononcer », c’est aussi une façon de penser par soi-même.</p>
+          </li>
+        </ul>
+        <aside class="rail" aria-label="Illustration">
+          <figure class="photo photo-landscape apres-photo">
+            <div class="photo-frame cadre-photo cadre-vide" aria-hidden="true"></div>
+            <figcaption class="photo-a-venir">Photo à venir : deux personnes discutent autour d’une table.</figcaption>
+          </figure>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-title">Se faire son propre avis sur l’actu</p>
+      <p><strong>Projet personnel, non commercial et non partisan de Nicolas Lanfrey.</strong></p>
+      <p>Réalisé avec l’aide de l’intelligence artificielle. Aucune affiliation politique.</p>
+      <p>Pas de cookie, pas de publicité. L’hébergeur GitHub enregistre l’adresse IP des visiteurs pour sa sécurité (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener noreferrer">en savoir plus <span class="ext">(site externe)</span></a>).</p>
+      <p class="footer-host"><strong>Hébergeur : GitHub, Inc.</strong>, 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Contact : <a href="https://support.github.com/contact" target="_blank" rel="noopener noreferrer">support.github.com/contact <span class="ext">(site externe)</span></a>.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
