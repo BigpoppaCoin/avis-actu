@@ -11,7 +11,7 @@
        qui ouvre la mini-app dans Telegram (à condition que la « Main Mini App » du bot soit configurée).
      - Vide : le bouton « Partager » partage le site complet https://meilleursia.fr/ .
      Voir GUIDE-BOTFATHER.md. */
-  var BOT_USERNAME = '';
+  var BOT_USERNAME = 'avisactu_bot';
   /* ======================================================= */
 
   var SITE = 'https://meilleursia.fr/';

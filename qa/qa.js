@@ -345,15 +345,19 @@ check('v5.3.1 : chiffres Telegram des deux sources, chacun attribué', /1 900[^<
   check('Mini-app tg/ : ready() et expand() appelés', /tg\.ready\(\)/.test(tgJs) && /tg\.expand\(\)/.test(tgJs));
   check('Mini-app tg/ : thème Telegram utilisé avec repli (variables --tg-theme-* et classe tg-sombre)', /--tg-theme-bg-color/.test(tgCss) && /tg-sombre/.test(tgCss) && /colorScheme === 'dark'/.test(tgJs));
   check('Mini-app tg/ : partage via openTelegramLink vers t.me/share/url', /openTelegramLink\(lienPartageTelegram\(\)\)/.test(tgJs) && /https:\/\/t\.me\/share\/url\?url=/.test(tgJs));
-  check('Mini-app tg/ : constante unique BOT_USERNAME = \'\' (vide) ; renseignée → t.me/<bot>?startapp, vide → site complet',
-    /var BOT_USERNAME = '';/.test(tgJs) && /bot \? 'https:\/\/t\.me\/' \+ encodeURIComponent\(bot\) \+ '\?startapp' : SITE/.test(tgJs) && !/meilleursia\.fr\/tg\//.test(tgJs.replace(/\/\*[\s\S]*?\*\//g, '')));
+  check('Mini-app tg/ : constante unique BOT_USERNAME = \'avisactu_bot\' ; renseignée → t.me/<bot>?startapp, vide → site complet',
+    /var BOT_USERNAME = 'avisactu_bot';/.test(tgJs) && (tgJs.match(/var BOT_USERNAME = /g) || []).length === 1 && /bot \? 'https:\/\/t\.me\/' \+ encodeURIComponent\(bot\) \+ '\?startapp' : SITE/.test(tgJs) && !/meilleursia\.fr\/tg\//.test(tgJs.replace(/\/\*[\s\S]*?\*\//g, '')));
   check('Mini-app tg/ : un seul bouton de partage dans le HTML (pas de bouton dans l’en-tête)', (tgHtml.match(/id="tg-(partager|share-top)"/g) || []).join(',') === 'id="tg-partager"');
   check('Mini-app tg/ : dans Telegram, le bouton de partage de la page est masqué (bouton principal de Telegram)', /if \(dansTelegram\) \{ b\.hidden = true; return; \}/.test(tgJs));
   check('Mini-app tg/ : libellé « Partager » si le partage du navigateur existe, sinon « Partager sur Telegram »', /b\.textContent = navigator\.share \? 'Partager' : 'Partager sur Telegram'/.test(tgJs));
   check('Mini-app tg/ : mention « nouvel onglet » adaptée dans Telegram (« dans ton navigateur »)', /Les liens s’ouvrent dans ton navigateur/.test(tgJs));
   check('Mini-app tg/ : mention de confidentialité propre à la mini-app (script telegram.org → IP), ajoutée seulement si le script est chargé',
     /if \(scriptTelegramCharge\) \{[\s\S]*?script depuis telegram\.org[\s\S]*?Telegram reçoit alors l’adresse IP[\s\S]*?n’enregistre aucune donnée de son côté/.test(tgJs));
-  check('Mini-app tg/ : guide BotFather explique où mettre le nom du bot (BOT_USERNAME dans tg/tg.js)', /BOT_USERNAME/.test(guide) && /tg\/tg\.js/.test(guide));
+  check('Mini-app tg/ : guide BotFather donne le bot @avisactu_bot et prévient que ?startapp ouvre la conversation tant que la Main Mini App n’est pas configurée',
+    /BOT_USERNAME/.test(guide) && /tg\/tg\.js/.test(guide) && /@avisactu_bot/.test(guide) && /ouvre \*\*la conversation avec le bot\*\*/.test(guide));
+  const readmeAll = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
+  check('README : plus de mention « brouillon » ni « non publié » pour la v5.3/v5.3.1, et qa/ indiqué comme présent dans le dépôt public',
+    !/brouillon/i.test(readmeAll) && !/non publi/i.test(readmeAll) && !/qa\/` reste non publié/.test(readmeAll) && /qa\/` est maintenant dans le dépôt public/.test(readmeAll));
   check('Mini-app tg/ : lien « Ouvrir le site complet » vers https://meilleursia.fr/', /id="tg-site" href="https:\/\/meilleursia\.fr\/"/.test(tgHtml) && /Ouvrir le site complet/.test(tgHtml));
   check('Mini-app tg/ : contenu repris de ../index.html et logique de ../app.js (pas de copie du texte)', /fetch\('\.\.\/index\.html'/.test(tgJs) && /chargerScript\('\.\.\/app\.js'\)/.test(tgJs) && /href="\.\.\/style\.css"/.test(tgHtml));
   check('Mini-app tg/ : aucun contenu éditorial recopié en dur (pas de titre du cas réel dans tg/)', !/Burnham/.test(tgHtml + tgJs + tgCss));

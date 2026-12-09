@@ -154,13 +154,13 @@ const FAKE_TG = `
       const origShare = navigator.share; try { Object.defineProperty(navigator, 'share', { value: undefined, configurable: true }); } catch (e) {}
       document.getElementById('tg-partager').click(); window.open = orig; try { Object.defineProperty(navigator, 'share', { value: origShare, configurable: true }); } catch (e) {}
       return opened; })()`);
-    check('Partage (navigateur, BOT_USERNAME vide) : lien partagé = site complet https://meilleursia.fr/ (pas /tg/)',
-      share.length === 1 && share[0].startsWith('https://t.me/share/url?url=' + encodeURIComponent('https://meilleursia.fr/') + '&'), share[0] || 'rien');
+    check('Partage (navigateur, BOT_USERNAME = avisactu_bot) : lien partagé = https://t.me/avisactu_bot?startapp',
+      share.length === 1 && share[0].startsWith('https://t.me/share/url?url=' + encodeURIComponent('https://t.me/avisactu_bot?startapp') + '&'), share[0] || 'rien');
     const shareNat = await evaluate(`(async () => { const got = []; const orig = navigator.share;
       Object.defineProperty(navigator, 'share', { value: (d) => { got.push(d.url); return Promise.resolve(); }, configurable: true });
       document.getElementById('tg-partager').click(); await new Promise(r => setTimeout(r, 100));
       Object.defineProperty(navigator, 'share', { value: orig, configurable: true }); return got; })()`);
-    check('Partage (navigateur avec navigator.share, BOT_USERNAME vide) : partage https://meilleursia.fr/', shareNat.length === 1 && shareNat[0] === 'https://meilleursia.fr/', shareNat.join(' | '));
+    check('Partage (navigateur avec navigator.share, BOT_USERNAME = avisactu_bot) : partage https://t.me/avisactu_bot?startapp', shareNat.length === 1 && shareNat[0] === 'https://t.me/avisactu_bot?startapp', shareNat.join(' | '));
 
     /* 2. Dans Telegram (fausse API), 360 px */
     await open(360, { tg: true });
@@ -196,8 +196,8 @@ const FAKE_TG = `
     await evaluate(`window["__tgTrigger"]('MainButton')`);
     await evaluate(`document.querySelector('.tg-vue[data-vue="semaine"] .cas-sources a').click();`);
     t = await evaluate(`window.__tgCalls.slice()`);
-    check('Telegram : bouton principal « Partager » → openTelegramLink vers t.me/share/url?url=https://meilleursia.fr/ (BOT_USERNAME vide)',
-      t.some(c => c.startsWith('openTelegramLink:https://t.me/share/url?url=' + encodeURIComponent('https://meilleursia.fr/') + '&')),
+    check('Telegram : bouton principal « Partager » → openTelegramLink vers t.me/share/url?url=https://t.me/avisactu_bot?startapp',
+      t.some(c => c.startsWith('openTelegramLink:https://t.me/share/url?url=' + encodeURIComponent('https://t.me/avisactu_bot?startapp') + '&')),
       t.filter(c => c.startsWith('openTelegramLink')).join(' | '));
     check('Telegram : un lien externe (source) s’ouvre avec openLink', t.some(c => c.startsWith('openLink:https://')));
     check('Telegram : retour haptique léger utilisé', t.some(c => c.startsWith('haptic:')));

@@ -1,17 +1,17 @@
-# Se faire son propre avis sur l’actu — version 5.3 (brouillon : rubrique hebdomadaire, non publiée)
+# Se faire son propre avis sur l’actu — version 5.3.1 (rubrique hebdomadaire + mini-app Telegram)
 
 Page web gratuite, en français, qui aide chacun à **vérifier une info par soi-même**.
 Elle ne dit jamais quoi penser, ne vise aucun parti, aucun média ni aucun gouvernement,
 et ne relaie aucune théorie du complot.
 
-**Statut : la v5.2 est en ligne** sur `https://meilleursia.fr` (GitHub Pages, dépôt `BigpoppaCoin/avis-actu`, branche `main`, racine ; le fichier `CNAME` contient `meilleursia.fr`). **La v5.3 (ce dossier) est un brouillon local : rien n’est poussé ni publié tant que Nicolas n’a pas validé.** Le fichier `CNAME` est conservé dans ce dossier pour que la publication ne casse pas le domaine.
+**Statut : la v5.3.1 est en ligne** sur `https://meilleursia.fr` depuis le 9 décembre 2026 (GitHub Pages, dépôt `BigpoppaCoin/avis-actu`, branche `main`, racine ; le fichier `CNAME` contient `meilleursia.fr`). Elle comprend la rubrique hebdomadaire « L’info trompeuse de la semaine » et la mini-app Telegram `https://meilleursia.fr/tg/`. Le dossier `qa/` (scripts de contrôle) est lui aussi dans le dépôt public depuis cette publication. Le fichier `CNAME` est conservé pour que la publication ne casse pas le domaine.
 
-## v5.3 — rubrique hebdomadaire « L’info trompeuse de la semaine » (brouillon, non publié)
+## v5.3 — rubrique hebdomadaire « L’info trompeuse de la semaine » (publiée le 9 décembre 2026, avec la v5.3.1)
 
 - **Où** : section `#semaine`, juste après l’intro et avant « Les 7 réflexes ». Entrée « Cas réel » dans le sommaire. La note « À savoir » de l’intro distingue maintenant les exemples inventés (étiquette « Exemple fictif ») et le cas réel (étiquette « Cas réel »).
 - **Principe** : une seule source de vérité, `edition/semaine.json`. Le script `edition/build.py` (Python 3, bibliothèque standard) écrit le bloc HTML entre `<!-- SEMAINE:DEBUT -->` et `<!-- SEMAINE:FIN -->` dans `index.html`. Pas de JavaScript côté visiteur, pas de requête réseau : le texte est dans la page (donc visible sans JS). Ne pas modifier ce bloc à la main : il est réécrit à chaque `build`.
 - **Structure d’une édition** : (1) Ce qui a circulé (affirmation reformulée, où elle a circulé, chiffres seulement s’ils sont donnés par la vérification) ; (2) D’où vient l’info (source d’origine) ; (3) Ce qui ne tient pas (faux, truqué ou déformé), chaque point pouvant renvoyer à l’un des 7 réflexes (`"reflexe": 1` à `7`) ; puis Sources (liens + date) et « Éditions précédentes (n) ».
-- **Dossiers** : `edition/semaine.json` (contenu), `edition/build.py` (génération, archivage, vérification des liens). `qa/` reste non publié ; `edition/` peut être publié ou non (il n’est pas nécessaire au fonctionnement du site).
+- **Dossiers** : `edition/semaine.json` (contenu), `edition/build.py` (génération, archivage, vérification des liens). `qa/` est maintenant dans le dépôt public (depuis la publication du 9 décembre 2026) ; `edition/` peut être publié ou non (il n’est pas nécessaire au fonctionnement du site).
 
 ### v5.3.1 — retours de relecture
 - Chapô recentré sur les vérifications (franceinfo, TF1 Info) ; erreurs linguistiques attribuées à Agentstvo (cité par franceinfo) ; argument de date présenté comme un indice, sans lien vers le réflexe 2 ; « Telegra.ph » écrit en clair ; chiffres Telegram des deux sources (1 900 Agentstvo/franceinfo, 1 200 TF1 Info/Visibrain).
@@ -43,9 +43,9 @@ et ne relaie aucune théorie du complot.
 - Plan DNS pour brancher `meilleursia.fr` (état actuel relevé, enregistrements à supprimer / créer, vérification du domaine) : `DNS-meilleursia-fr.md`.
 - Pour mettre une vraie photo : placer un `<img>` (avec un texte alternatif) dans le cadre `.cadre-photo` correspondant et retirer la classe `cadre-vide` de ce cadre.
 
-## Tests (non publiés avec le site)
+## Tests (dossier `qa/`, présent dans le dépôt public depuis le 9 décembre 2026)
 
-`qa/dom-test.js` a besoin de `jsdom` : `cd qa && npm install` (installe `jsdom` d’après `qa/package.json`, dans `qa/node_modules`, non versionné), puis `NODE_PATH=qa/node_modules node qa/dom-test.js`. `qa/contrast.js` et `qa/overflow.js` ont besoin de Google Chrome (headless). Le dépôt public ne contient que le site ; les tests restent dans le dossier de travail `/workspace/avis-actu/qa`.
+`qa/dom-test.js` a besoin de `jsdom` : `cd qa && npm install` (installe `jsdom` d’après `qa/package.json`, dans `qa/node_modules`, non versionné), puis `NODE_PATH=qa/node_modules node qa/dom-test.js`. `qa/contrast.js` et `qa/overflow.js` ont besoin de Google Chrome (headless). Le dépôt public contient aussi les scripts de test du dossier `qa/` (`qa/node_modules` n’est pas versionné).
 
 Les versions précédentes sont sauvegardées dans `/workspace/avis-actu-v1-backup/`, `/workspace/avis-actu-v2-backup/`, `/workspace/avis-actu-v3-backup/`, `/workspace/avis-actu-v4-backup/`, `/workspace/avis-actu-v41-backup/` `/workspace/avis-actu-backup-v42/` (la v4.2, avant le changement de style) et `/workspace/avis-actu-backup-v5/` (la v5) et `/workspace/avis-actu-backup-v51/` (la v5.1, avant la publication).
 

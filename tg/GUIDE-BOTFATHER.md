@@ -37,21 +37,16 @@ Telegram permet aussi de définir une **« Main Mini App »** (mini-app principa
 - Dans @BotFather, ouvre les réglages de ton bot et cherche l’option de la mini-app principale (« Main Mini App »).
 - Donne l’adresse : `https://meilleursia.fr/tg/`
 
-## Étape 3 bis — Indiquer le nom du bot dans la mini-app (pour le bouton « Partager »)
+## Étape 3 bis — Nom du bot dans la mini-app (pour le bouton « Partager »)
 
-Le bouton **Partager** de la mini-app doit envoyer un lien qui ouvre **la mini-app dans Telegram**, pas une simple page web.
-Ce lien a la forme `https://t.me/nom_du_bot?startapp` (il marche si la « Main Mini App » du bot est configurée, voir étape 3).
+Ton bot existe : **@avisactu_bot**. Son nom est déjà inscrit dans la mini-app, dans le fichier **`tg/tg.js`**, tout en haut sous « RÉGLAGE » :
+`var BOT_USERNAME = 'avisactu_bot';`
 
-Une fois le bot créé :
+Grâce à cela, le bouton **Partager** partage le lien `https://t.me/avisactu_bot?startapp`.
 
-1. Ouvre le fichier **`tg/tg.js`** de la mini-app.
-2. Tout en haut, sous « RÉGLAGE », trouve la ligne :
-   `var BOT_USERNAME = '';`
-3. Écris le nom d’utilisateur du bot **sans le @** entre les apostrophes. Exemple :
-   `var BOT_USERNAME = 'avisactu_bot';`
-4. Enregistre le fichier. Il faudra ensuite publier la mini-app pour que le changement soit en ligne (seulement avec ton OK).
+**Attention :** ce lien n’ouvre directement la mini-app que si la **« Main Mini App »** du bot est configurée dans @BotFather (étape 3). Tant qu’elle ne l’est pas, le lien ouvre **la conversation avec le bot** ; là, le bouton **Menu** ouvre la mini-app. Ce n’est pas grave, c’est acceptable.
 
-Si la ligne reste vide (`''`), le bouton « Partager » partage le site complet `https://meilleursia.fr/`, qui fonctionne partout.
+Si un jour tu changes de bot, remplace `avisactu_bot` par le nouveau nom, sans le @. Si la ligne est vide (`''`), le bouton « Partager » partage le site complet `https://meilleursia.fr/`.
 
 ## Étape 4 — Tester
 
@@ -78,6 +73,6 @@ Si la ligne reste vide (`''`), le bouton « Partager » partage le site complet 
 - La mini-app est une page web : elle n’a pas besoin de serveur, de paiement ni de code secret.
 - Dans Telegram, la page suit le thème clair ou sombre choisi par l’utilisateur.
 - Il n’y a qu’un seul bouton de partage : dans Telegram, c’est le bouton principal de Telegram en bas de l’écran ; hors Telegram, c’est un bouton dans la page.
-- Le lien partagé dépend de `BOT_USERNAME` dans `tg/tg.js` (voir étape 3 bis).
+- Le lien partagé est `https://t.me/avisactu_bot?startapp` (`BOT_USERNAME` dans `tg/tg.js`, voir étape 3 bis). Sans « Main Mini App » configurée, il ouvre la conversation avec le bot, où le bouton Menu ouvre la mini-app.
 - Le script officiel de Telegram n’est chargé que lorsque la page est ouverte dans Telegram. Hors Telegram, le navigateur ne contacte pas telegram.org.
 - Le contenu vient de la page principale du site : quand une nouvelle édition de « L’info trompeuse de la semaine » est publiée sur le site, la mini-app l’affiche aussi, sans rien refaire.
