@@ -1,0 +1,175 @@
+/* ==========================================================================
+   Avis actu — mini-app Telegram (https://meilleursia.fr/tg/)
+   Réutilise ../style.css (palette bleu nuit / rouge / blanc / gris, police Archivo locale).
+   Thème Telegram : les couleurs de style.css passent par les variables --navy / --white / --grey.
+   Ici on sépare les RÔLES : --fond (surfaces claires), --encre (texte), --bloc (aplats bleu nuit),
+   --sur-bloc (texte sur aplat). Hors Telegram, ou si le fond Telegram est clair : rendu identique au site.
+   Si Telegram est en thème sombre (colorScheme = dark), tg.js ajoute la classe .tg-sombre sur <html>
+   et les rôles suivent les variables --tg-theme-* fournies par Telegram.
+   ========================================================================== */
+
+:root {
+  --fond: var(--white);
+  --fond-2: var(--grey);
+  --encre: var(--navy);
+  --encre-douce: var(--navy-75);
+  --bloc: var(--navy);
+  --sur-bloc: var(--white);
+  --sur-bloc-doux: var(--on-navy-soft);
+  --accent: var(--red);
+  --trait: var(--rule);
+  --tg-haut: calc(var(--tg-safe-area-inset-top, 0px) + var(--tg-content-safe-area-inset-top, 0px));
+  --tg-bas: calc(var(--tg-safe-area-inset-bottom, 0px) + var(--tg-content-safe-area-inset-bottom, 0px));
+}
+
+html.tg-sombre {
+  --fond: var(--tg-theme-bg-color, #1C1C1D);
+  --fond-2: var(--tg-theme-secondary-bg-color, #2A2A2C);
+  --encre: var(--tg-theme-text-color, #FFFFFF);
+  --encre-douce: var(--tg-theme-hint-color, #AAAAAA);
+  --bloc: var(--tg-theme-secondary-bg-color, #2A2A2C);
+  --sur-bloc: var(--tg-theme-text-color, #FFFFFF);
+  --sur-bloc-doux: var(--tg-theme-hint-color, #CCCCCC);
+  --accent: var(--red);
+  --trait: color-mix(in srgb, var(--encre) 25%, var(--fond));
+}
+
+/* Thème sombre Telegram : les variables du site prennent le rôle « encre » ou « fond ».
+   --navy sert surtout de couleur de texte et de filet → encre ; --white sert de fond clair et de texte
+   sur les aplats bleu nuit. Les quelques aplats bleu nuit (exceptions) sont rétablis plus bas. */
+html.tg-sombre {
+  --navy: var(--encre);
+  --white: var(--fond);
+  --grey: var(--fond-2);
+  --navy-75: var(--encre-douce);
+  --rule: var(--trait);
+  --on-navy-soft: var(--sur-bloc-doux);
+}
+
+/* Défilement vers une ancre : laisser la place à l'en-tête collant */
+.tg-app .tg-vue [id] { scroll-margin-top: calc(6.5rem + var(--tg-haut)); }
+.tg-app .tg-vue > section { border-top: 0; }
+.tg-app .tg-vue > section + section { border-top: 6px solid var(--navy); margin-top: 1.5rem; }
+
+/* Exceptions du thème sombre. Principe : --navy (texte/filets) → encre Telegram, --white (fonds) → fond Telegram.
+   1) Aplats bleu nuit du site : on garde un aplat sombre distinct du fond (--bloc) avec texte clair (--sur-bloc). */
+html.tg-sombre .cas-tete,
+html.tg-sombre .reflexes > #reflexe-3,
+html.tg-sombre .reflexes > #reflexe-6::before,
+html.tg-sombre #outils h3,
+html.tg-sombre .btn:hover:not([disabled]),
+html.tg-sombre .btn-primary:hover:not([disabled]),
+html.tg-sombre .btn.is-correct,
+html.tg-sombre .angle-buttons .btn[aria-pressed="true"]:hover {
+  background: var(--bloc);
+  color: var(--sur-bloc);
+}
+html.tg-sombre .cas-tete h3,
+html.tg-sombre .cas-preparation,
+html.tg-sombre .reflexes > #reflexe-3 h3,
+html.tg-sombre .reflexes > #reflexe-3::before,
+html.tg-sombre .reflexes > #reflexe-3 a { color: var(--sur-bloc); }
+/* 2) Éléments rouges à texte blanc : le blanc reste blanc */
+html.tg-sombre .btn-primary,
+html.tg-sombre .angle-buttons .btn[aria-pressed="true"],
+html.tg-sombre .label-fictif,
+html.tg-sombre .etape-num,
+html.tg-sombre .kicker,
+html.tg-sombre .reflexe-lien:hover { color: #FFFFFF; }
+/* 3) Étiquette « Cas réel » : fond clair, texte sombre, comme sur le site */
+html.tg-sombre .label-reel { background: var(--sur-bloc); color: var(--bloc); }
+html.tg-sombre .reflexes > #reflexe-3 .example--une { border-top-color: var(--sur-bloc); border-bottom-color: var(--sur-bloc); }
+
+/* ---------- Mise en page mobile d'abord (360 px) ---------- */
+.tg-app { padding-bottom: var(--tg-bas); }
+.tg-top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding-top: var(--tg-haut);
+  background: var(--bloc);
+  color: var(--sur-bloc);
+  border-bottom: 4px solid var(--accent);
+}
+.tg-top-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.55rem 0.9rem 0.45rem;
+}
+.tg-brand { margin: 0; display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
+.tg-brand-name { font-weight: 900; font-size: 1.35rem; letter-spacing: -0.01em; }
+.tg-brand-sub { font-size: 0.8rem; color: var(--sur-bloc-doux); }
+.tg-tabs a:focus-visible { outline: 3px solid var(--white); outline-offset: 2px; }
+
+.tg-tabs ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tg-tabs ul::-webkit-scrollbar { display: none; }
+.tg-tabs li { flex: 1 1 0; min-width: max-content; }
+.tg-tabs a {
+  display: block;
+  padding: 0.45rem 0.3rem 0.5rem;
+  text-align: center;
+  color: var(--sur-bloc);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.92rem;
+  font-stretch: 85%;
+  border-bottom: 4px solid transparent;
+  white-space: nowrap;
+}
+.tg-tabs a[aria-current="page"] { border-bottom-color: var(--accent); }
+
+.tg-main { max-width: 46rem; margin: 0 auto; }
+.tg-etat { margin: 0; padding: 1rem 0.9rem; }
+.tg-etat[hidden] { display: none; }
+
+/* Vues : une rubrique à la fois */
+.tg-vue[hidden] { display: none; }
+.tg-app .tg-vue .wrap { width: 100%; padding-left: 0.9rem; padding-right: 0.9rem; padding-top: 1.1rem; padding-bottom: 1.4rem; }
+.tg-app .tg-vue section { padding-top: 0; padding-bottom: 0; }
+.tg-app .tg-vue .rail,
+.tg-app .tg-vue .photo { display: none; }
+.tg-app .tg-vue h2 { font-size: 1.9rem; line-height: 1.05; }
+.tg-app .tg-vue .cas-tete h3 { font-size: 1.65rem; }
+.tg-app .tg-vue .kicker { margin-top: 0; }
+
+/* Boutons d'action en bas */
+.tg-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
+  padding: 1.2rem 0.9rem 0.6rem;
+  border-top: 2px solid var(--trait);
+}
+.tg-actions .btn { text-align: center; width: 100%; }
+.tg-actions .btn[hidden] { display: none; }
+/* Dans Telegram, seul le lien « site complet » reste en bas : le partage passe par le bouton principal de Telegram */
+html.tg-dans-telegram .tg-actions { grid-template-columns: 1fr; }
+
+.tg-footer {
+  padding: 0.6rem 0.9rem 1.4rem;
+  font-size: 0.88rem;
+  color: var(--encre-douce);
+}
+.tg-footer p { margin: 0 0 0.4rem; }
+
+/* Tablette / ordinateur : colonne centrée façon téléphone large */
+@media (min-width: 48rem) {
+  .tg-top-inner, .tg-tabs ul { max-width: 46rem; margin: 0 auto; }
+  .tg-actions { grid-template-columns: 1fr 1fr; }
+  .tg-app .tg-vue .reflexes { grid-template-columns: 1fr; }
+}
+
+/* Petits écrans (320 px) : onglets un peu plus petits et plus étroits pour que les 5 tiennent */
+@media (max-width: 21.25rem) {
+  .tg-tabs a { font-size: 0.8rem; font-stretch: 75%; padding-left: 0.15rem; padding-right: 0.15rem; }
+}

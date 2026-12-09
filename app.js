@@ -348,18 +348,32 @@
     }
   }
 
+  /* ---------- Rubrique hebdomadaire : ligne « Prochaine édition en préparation » ----------
+     Affichée seulement si l'édition date de plus de 10 jours. Sans JavaScript, elle reste cachée (attribut hidden). */
+  function isEditionStale(isoDate, now, maxDays) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(isoDate || '');
+    if (!m) return false;
+    var d = new Date(+m[1], +m[2] - 1, +m[3]);
+    return (now - d) / 86400000 > (maxDays || 10);
+  }
+
+  function initEditionNotice() {
+    var el = document.querySelector('.cas-preparation[data-redige-le]');
+    if (el && isEditionStale(el.getAttribute('data-redige-le'), new Date(), 10)) el.hidden = false;
+  }
+
   if (typeof document !== 'undefined') {
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', function () { initQuiz(); initAngles(); initTicker(); });
+      document.addEventListener('DOMContentLoaded', function () { initQuiz(); initAngles(); initTicker(); initEditionNotice(); });
     } else {
       initQuiz();
       initAngles();
-      
       initTicker();
+      initEditionNotice();
     }
   }
 
   if (typeof module !== 'undefined' && module.exports) {
-    module.exports = { QUIZ: QUIZ, ANGLES: ANGLES, LABELS: LABELS, checkAnswer: checkAnswer, score: score };
+    module.exports = { QUIZ: QUIZ, ANGLES: ANGLES, LABELS: LABELS, checkAnswer: checkAnswer, score: score, isEditionStale: isEditionStale };
   }
 })();

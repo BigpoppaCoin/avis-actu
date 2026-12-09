@@ -1,0 +1,8 @@
+{
+  "name": "avis-actu-qa",
+  "private": true,
+  "description": "Outils de contrôle qualité de la page « Se faire son propre avis sur l’actu » (non publiés avec le site).",
+  "devDependencies": {
+    "jsdom": "^26.0.0"
+  }
+}

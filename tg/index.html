@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Avis actu — mini-app Telegram</title>
+  <meta name="description" content="Version mini-app Telegram d’Avis actu : l’info trompeuse de la semaine et des réflexes pour vérifier une info par soi-même.">
+  <!-- Le script officiel Telegram (https://telegram.org/js/telegram-web-app.js) est chargé par tg.js,
+       uniquement quand la page est ouverte dans Telegram (voir chargerTelegram). -->
+  <!-- Style du site principal, réutilisé tel quel (couleurs, police Archivo locale, cartes) -->
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="tg.css">
+</head>
+<body class="tg-app">
+  <a class="skip-link" href="#tg-contenu">Aller au contenu</a>
+
+  <header class="tg-top">
+    <div class="tg-top-inner">
+      <p class="tg-brand"><span class="tg-brand-name">Avis actu</span><span class="tg-brand-sub">Se faire son propre avis sur l’actu</span></p>
+    </div>
+    <nav class="tg-tabs" aria-label="Rubriques">
+      <ul id="tg-tabs-list" role="list">
+        <li><a href="#semaine" data-vue="semaine" aria-current="page">Semaine</a></li>
+        <li><a href="#reflexes" data-vue="reflexes">Réflexes</a></li>
+        <li><a href="#exercice" data-vue="exercice">Exercice</a></li>
+        <li><a href="#angles" data-vue="angles">Angles</a></li>
+        <li><a href="#outils" data-vue="outils">Outils</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="tg-contenu" class="tg-main">
+    <p class="tg-etat" id="tg-etat" role="status">Chargement…</p>
+    <div id="tg-vues"></div>
+
+    <section class="tg-actions" aria-label="Partager et site complet">
+      <!-- Bouton de partage hors Telegram seulement (libellé réglé par tg.js). Dans Telegram : bouton principal de Telegram. -->
+      <button type="button" class="btn btn-primary tg-btn-partager" id="tg-partager">Partager</button>
+      <a class="btn tg-btn-site" id="tg-site" href="https://meilleursia.fr/">Ouvrir le site complet</a>
+    </section>
+
+    <footer class="tg-footer" id="tg-footer">
+      <!-- Repris du pied de page du site, puis complété par tg.js avec la mention propre à la mini-app. -->
+    </footer>
+  </main>
+
+  <noscript>
+    <p class="tg-etat">Cette mini-app a besoin de JavaScript. <a href="https://meilleursia.fr/">Ouvrir le site complet</a>.</p>
+  </noscript>
+
+  <script src="tg.js"></script>
+</body>
+</html>

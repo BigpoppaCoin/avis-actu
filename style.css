@@ -926,6 +926,85 @@ details.more .tools { margin: 0; padding: 0.8rem; background: var(--grey); }
   .rail .photo { max-width: none; }
 }
 
+
+/* ---------- L’info trompeuse de la semaine (cas réel) ---------- */
+#semaine { background: var(--white); }
+.semaine-intro { font-size: 1.1rem; max-width: 52rem; }
+.semaine-methode { max-width: 52rem; margin-top: 1rem; color: var(--navy-75); border-top: 1px solid var(--rule); padding-top: 0.8rem; }
+
+.cas { margin: 1.4rem 0 0; border: 3px solid var(--navy); background: var(--white); }
+.cas-tete { background: var(--navy); color: var(--white); border-top: 6px solid var(--red); padding: 1.1rem 1.2rem 1.3rem; }
+.cas-labels { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.8rem; margin: 0 0 0.8rem; }
+.label-reel {
+  display: inline-block;
+  padding: 0.05rem 0.55rem;
+  background: var(--white);
+  color: var(--navy);
+  border-left: 6px solid var(--red);
+  font-weight: 900;
+  font-stretch: 85%;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.cas-preparation { margin: -0.3rem 0 0.8rem; font-weight: 700; font-size: 0.95rem; color: var(--white); border-left: 4px solid var(--red); padding-left: 0.6rem; }
+.cas-preparation[hidden] { display: none; }
+.cas-date { font-weight: 700; font-stretch: 90%; font-size: 0.95rem; color: var(--on-navy-soft); }
+.cas-tete h3 { margin: 0 0 0.6rem; color: var(--white); font-size: clamp(1.8rem, 1.3rem + 2vw, 2.6rem); line-height: 1.05; overflow-wrap: anywhere; }
+.cas-chapo { margin: 0; font-size: 1.08rem; max-width: 52rem; }
+
+.cas-etape { padding: 1.1rem 1.2rem 0.5rem; border-top: 2px solid var(--rule); }
+.cas-etape h4 { margin: 0 0 0.6rem; font-size: 1.45rem; line-height: 1.1; display: flex; align-items: flex-start; gap: 0.6rem; }
+.etape-num {
+  flex: 0 0 auto;
+  min-width: 1.9rem;
+  padding: 0.1rem 0.4rem 0;
+  background: var(--red);
+  color: var(--white);
+  text-align: center;
+  font-weight: 900;
+  line-height: 1.4;
+}
+.cas-etape-corps { min-width: 0; overflow-wrap: anywhere; }
+.cas-etape-corps > p:last-child { margin-bottom: 0.7rem; }
+.cas-chiffres { margin: 0.2rem 0 0.8rem; padding: 0.7rem 0 0 1.2rem; border-top: 1px solid var(--rule); font-size: 0.97rem; }
+.cas-chiffres li { margin-bottom: 0.4rem; }
+.cas-chiffres li::marker { color: var(--red); }
+.cas-points { list-style: none; margin: 0; padding: 0; }
+.cas-points li { border-left: 6px solid var(--red); padding: 0.1rem 0 0.1rem 0.9rem; margin-bottom: 1rem; }
+.cas-points li p { margin: 0; }
+.reflexe-lien {
+  display: inline-block;
+  margin-top: 0.45rem;
+  padding: 0.05rem 0.5rem;
+  border: 2px solid var(--red);
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1.5;
+  text-decoration: none;
+}
+.reflexe-lien:hover { background: var(--red); color: var(--white); }
+
+.cas-sources { background: var(--grey); border-top: 2px solid var(--navy); padding: 1rem 1.2rem 0.6rem; overflow-wrap: anywhere; }
+.cas-sources h4 { margin: 0 0 0.5rem; font-size: 1.3rem; }
+.cas-sources ul { margin: 0 0 0.6rem; padding-left: 1.2rem; }
+.cas-sources li { margin-bottom: 0.45rem; }
+.cas-sources a { font-weight: 700; }
+
+details.archives { margin-top: 1.4rem; }
+.archives-corps { padding: 0.9rem 1rem 0.5rem; background: var(--grey); overflow-wrap: anywhere; }
+.archives-liste { margin: 0 0 0.6rem; padding-left: 1.2rem; }
+.archives-liste li { margin-bottom: 0.7rem; }
+.archives-vide { margin: 0 0 0.5rem; }
+
+@media (min-width: 48rem) {
+  .cas-tete { padding: 1.4rem 1.7rem 1.6rem; }
+  .cas-etape { display: grid; grid-template-columns: 13rem minmax(0, 1fr); column-gap: 1.6rem; padding: 1.3rem 1.7rem 0.6rem; }
+  .cas-etape h4 { margin-bottom: 0; }
+  .cas-sources { padding: 1.1rem 1.7rem 0.7rem; }
+}
+
 /* ---------- Pied de page ---------- */
 .site-footer {
   background: var(--navy);

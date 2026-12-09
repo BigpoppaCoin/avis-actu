@@ -1,0 +1,66 @@
+{
+  "rubrique": "L’info trompeuse de la semaine",
+  "intro": "Un cas réel déjà vérifié par des médias reconnus : d’où vient l’info, ce qui est faux ou déformé, et quel réflexe aide. Cette rubrique ne prend pas position sur le fond d’un sujet : elle montre comment une information a circulé et comment elle a été vérifiée.",
+  "methode": "Comment le cas est choisi : on retient une affaire qui a beaucoup circulé et qui a déjà été vérifiée par des médias reconnus. Ce n’est pas un classement officiel des infos les plus partagées, qui n’existe pas.",
+  "edition": {
+    "semaine": "Semaine du 7 décembre 2026",
+    "redige_le": "2026-12-08",
+    "titre": "Une fausse « conversation » entre Emmanuel Macron et Andy Burnham",
+    "chapo": "Un texte présenté comme la transcription d’un appel entre le président français et le Premier ministre britannique a beaucoup circulé début décembre. Des vérifications de franceinfo et de TF1 Info montrent qu’il ne tient pas ; Paris et Londres le démentent. Voici d’où il vient et ce qui a été relevé.",
+    "circule": {
+      "titre": "Ce qui a circulé",
+      "paragraphes": [
+        "Un texte affirme retranscrire un appel téléphonique du 16 octobre 2026 entre Emmanuel Macron et le Premier ministre britannique, Andy Burnham. Les deux dirigeants y souhaiteraient prolonger la guerre en Ukraine jusqu’en 2029 et voir la Russie perdre l’enclave de Kaliningrad et la Crimée (franceinfo).",
+        "Il a été relayé sur Telegram et sur le réseau X, puis par des médias d’État russes (franceinfo, TF1 Info). Le 3 décembre, le porte-parole du Kremlin a dit ne pas douter de son authenticité, sans présenter d’élément matériel pour l’établir (franceinfo)."
+      ],
+      "chiffres": [
+        "Près de 19 500 messages sur X contenant « Macron et Burnham » depuis le 1er décembre, presque tous le 2 décembre, dont 2 700 seulement en français (analyse de TF1 Info avec l’outil Visibrain).",
+        "Plus de 1 900 publications autour de cette fausse conversation sur Telegram, en un peu plus de trois heures le 2 décembre au soir, selon le média indépendant russe Agentstvo, cité par franceinfo.",
+        "Plus de 1 200 publications sur Telegram au cours de la seule soirée du 2 décembre, selon TF1 Info, qui s’appuie sur l’outil d’analyse Visibrain.",
+        "TF1 Info estime que l’effet est resté relativement modeste en français."
+      ]
+    },
+    "origine": {
+      "titre": "D’où vient l’info",
+      "paragraphes": [
+        "Selon franceinfo, les premières traces datent du lundi 30 novembre : le texte est publié en japonais, avec une traduction en anglais, sur deux plateformes où n’importe quel internaute peut publier du contenu (Telegra.ph et Medium), par un utilisateur anonyme. Aucun enregistrement sonore n’accompagne le texte.",
+        "Le mercredi 2 décembre, des comptes et des médias sud-africains le reprennent, comme s’il était authentique. Le soir, des chaînes Telegram russes le relaient, puis les agences d’État TASS et RIA Novosti (franceinfo).",
+        "Selon franceinfo, il s’agit d’une opération d’ingérence numérique étrangère, probablement menée par des opérateurs russes. Le média précise que l’implication directe d’une organisation précise n’est pas établie.",
+        "Côté officiel : l’Élysée répond que « tout est faux et grossier » (TF1 Info), et le gouvernement britannique dément formellement l’existence de cette conversation (franceinfo)."
+      ]
+    },
+    "deforme": {
+      "titre": "Ce qui ne tient pas",
+      "points": [
+        {
+          "texte": "Personne ne signe le texte. Il vient d’un compte anonyme, sans enregistrement ni explication sur la façon dont l’appel aurait été intercepté (franceinfo). Un professeur de linguistique de l’Inalco, spécialiste du japonais, interrogé par TF1 Info, juge le japonais « extrêmement peu naturel », proche de ce que produisaient les traducteurs automatiques d’il y a dix ans. Les textes en japonais et en anglais comportent aussi plusieurs erreurs linguistiques, relevées notamment par le média indépendant russe Agentstvo (cité par franceinfo).",
+          "reflexe": 1
+        },
+        {
+          "texte": "La date peut aussi servir d’indice, parmi d’autres. Le texte situe l’appel le 16 octobre 2026. Selon TF1 Info, l’agenda en ligne d’Emmanuel Macron ne mentionne aucun appel avec Andy Burnham ce jour-là, et ce dernier était en déplacement en Écosse. Ces éléments ne prouvent pas à eux seuls que le texte est faux, mais ils s’ajoutent aux autres indices."
+        },
+        {
+          "texte": "Plusieurs sites en parlent, mais ils ne sont pas indépendants. Selon franceinfo, le fait que des médias étrangers reprennent le faux document lui donne une apparence de crédibilité, pour qu’il soit ensuite cité depuis la Russie. Voir plusieurs sites répéter une info ne prouve pas qu’elle a été confirmée : regarde s’ils citent une source d’origine.",
+          "reflexe": 6
+        }
+      ]
+    },
+    "sources": [
+      {
+        "nom": "franceinfo",
+        "titre": "On a retracé l’itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+        "date": "4 décembre 2026",
+        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html"
+      },
+      {
+        "nom": "TF1 Info (rubrique VÉRIF’)",
+        "titre": "Fausse écoute Emmanuel Macron - Andy Burnham : un document douteux, révélateur des réseaux de propagande prorusse",
+        "date": "4 décembre 2026, mis à jour le 5 décembre",
+        "url": "https://www.tf1info.fr/international/verif-fausse-ecoute-emmanuel-macron-andy-burnham-un-document-douteux-revelateur-des-reseaux-de-propagande-prorusse-2479698.html"
+      }
+    ]
+  },
+  "archives": [],
+  "kicker": "Chaque semaine",
+  "en_preparation": "Prochaine édition en préparation"
+}
