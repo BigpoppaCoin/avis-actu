@@ -3,64 +3,95 @@
   "intro": "Un cas réel déjà vérifié par des médias reconnus : d’où vient l’info, ce qui est faux ou déformé, et quel réflexe aide. Cette rubrique ne prend pas position sur le fond d’un sujet : elle montre comment une information a circulé et comment elle a été vérifiée.",
   "methode": "Comment le cas est choisi : on retient une affaire qui a beaucoup circulé et qui a déjà été vérifiée par des médias reconnus. Ce n’est pas un classement officiel des infos les plus partagées, qui n’existe pas.",
   "edition": {
-    "semaine": "Semaine du 7 décembre 2026",
-    "redige_le": "2026-12-08",
-    "titre": "Une fausse « conversation » entre Emmanuel Macron et Andy Burnham",
-    "chapo": "Un texte présenté comme la transcription d’un appel entre le président français et le Premier ministre britannique a beaucoup circulé début décembre. Des vérifications de franceinfo et de TF1 Info montrent qu’il ne tient pas ; Paris et Londres le démentent. Voici d’où il vient et ce qui a été relevé.",
+    "semaine": "Semaine du 14 décembre 2026",
+    "redige_le": "2026-12-14",
+    "titre": "Un « serpent » sur un vitrail de Notre-Dame : une photo modifiée par un logiciel",
+    "chapo": "Une image présentée comme un détail des nouveaux vitraux de Notre-Dame de Paris, où une forme de serpent semble sortir de la bouche de la Vierge, a circulé sur X début décembre. Selon franceinfo et 20 Minutes, ce détail n’existe pas sur le vitrail : la photo avait été modifiée par un outil d’intelligence artificielle. Voici d’où elle vient et ce qui a été relevé.",
     "circule": {
       "titre": "Ce qui a circulé",
       "paragraphes": [
-        "Un texte affirme retranscrire un appel téléphonique du 16 octobre 2026 entre Emmanuel Macron et le Premier ministre britannique, Andy Burnham. Les deux dirigeants y souhaiteraient prolonger la guerre en Ukraine jusqu’en 2029 et voir la Russie perdre l’enclave de Kaliningrad et la Crimée (franceinfo).",
-        "Il a été relayé sur Telegram et sur le réseau X, puis par des médias d’État russes (franceinfo, TF1 Info). Le 3 décembre, le porte-parole du Kremlin a dit ne pas douter de son authenticité, sans présenter d’élément matériel pour l’établir (franceinfo)."
+        "Le lundi 7 décembre 2026, six nouveaux vitraux dessinés par l’artiste Claire Tabouret et réalisés par l’atelier Simon-Marq ont été inaugurés à Notre-Dame de Paris, en présence d’Emmanuel Macron et de l’archevêque de Paris. Ils remplacent des verrières non figuratives conçues dans les années 1860 sous la direction de Viollet-le-Duc (20 Minutes).",
+        "Des internautes partagent un détail présenté comme tiré de l’un de ces vitraux : on y voit le visage de la Vierge Marie et une forme allongée qui semble sortir de sa bouche. Selon eux, c’est un serpent ; ils dénoncent un blasphème, voire des vitraux « sataniques » (franceinfo).",
+        "Selon 20 Minutes, l’image « enflamme X » et des comptes complotistes y voient « une obscénité ou un symbole luciférien ». Elle s’ajoute à d’autres théories qui visent ces vitraux depuis la présentation des maquettes en décembre 2025, comme une prétendue ressemblance entre la Vierge et une disciple de la secte de Charles Manson (20 Minutes).",
+        "Ce n’est pas une première : en 2024, à la réouverture de la cathédrale, de fausses images de vitraux avaient déjà circulé (franceinfo)."
       ],
       "chiffres": [
-        "Près de 19 500 messages sur X contenant « Macron et Burnham » depuis le 1er décembre, presque tous le 2 décembre, dont 2 700 seulement en français (analyse de TF1 Info avec l’outil Visibrain).",
-        "Plus de 1 900 publications autour de cette fausse conversation sur Telegram, en un peu plus de trois heures le 2 décembre au soir, selon le média indépendant russe Agentstvo, cité par franceinfo.",
-        "Plus de 1 200 publications sur Telegram au cours de la seule soirée du 2 décembre, selon TF1 Info, qui s’appuie sur l’outil d’analyse Visibrain.",
-        "TF1 Info estime que l’effet est resté relativement modeste en français."
+        "6 vitraux, d’une surface totale d’environ 120 m², installés dans les chapelles du bas-côté sud de la nef (Ville de Paris)."
       ]
     },
     "origine": {
       "titre": "D’où vient l’info",
       "paragraphes": [
-        "Selon franceinfo, les premières traces datent du lundi 30 novembre : le texte est publié en japonais, avec une traduction en anglais, sur deux plateformes où n’importe quel internaute peut publier du contenu (Telegra.ph et Medium), par un utilisateur anonyme. Aucun enregistrement sonore n’accompagne le texte.",
-        "Le mercredi 2 décembre, des comptes et des médias sud-africains le reprennent, comme s’il était authentique. Le soir, des chaînes Telegram russes le relaient, puis les agences d’État TASS et RIA Novosti (franceinfo).",
-        "Selon franceinfo, il s’agit d’une opération d’ingérence numérique étrangère, probablement menée par des opérateurs russes. Le média précise que l’implication directe d’une organisation précise n’est pas établie.",
-        "Côté officiel : l’Élysée répond que « tout est faux et grossier » (TF1 Info), et le gouvernement britannique dément formellement l’existence de cette conversation (franceinfo)."
+        "La photo modifiée a d’abord été diffusée sur X par La Tribune de l’Art le 2 décembre (selon le site lui-même), puis dans son article du 3 décembre (20 Minutes indique le 5 décembre), avant l’inauguration. Ce site spécialisé critique le remplacement des anciens vitraux et évoque deux procédures judiciaires encore en cours ; il présentait l’image comme une exclusivité transmise par une source.",
+        "Interrogé par franceinfo, le fondateur du site explique que sa source lui avait dit avoir recadré la photo, sans préciser qu’elle avait utilisé un outil d’intelligence artificielle. C’est un confrère journaliste, qui avait vu les vrais vitraux, qui lui a signalé que ce n’était « pas la même photo ».",
+        "Dans un addendum daté du 7 décembre, La Tribune de l’Art indique que le logiciel utilisé pour « redresser » la photo a « manifestement ajouté quelques modifications », et publie la photo originale. Le fondateur du site a aussi publié des messages pour expliquer l’erreur (franceinfo), mais l’image a continué de circuler (20 Minutes).",
+        "Côté officiel : le diocèse de Paris a présenté le sens des six vitraux, réunis sous le titre « La Verrière de la Pentecôte ». Sur le quatrième, Marie et les Apôtres reçoivent l’Esprit Saint sous la forme de langues de feu (message du diocèse cité par 20 Minutes)."
       ]
     },
     "deforme": {
       "titre": "Ce qui ne tient pas",
       "points": [
         {
-          "texte": "Personne ne signe le texte. Il vient d’un compte anonyme, sans enregistrement ni explication sur la façon dont l’appel aurait été intercepté (franceinfo). Un professeur de linguistique de l’Inalco, spécialiste du japonais, interrogé par TF1 Info, juge le japonais « extrêmement peu naturel », proche de ce que produisaient les traducteurs automatiques d’il y a dix ans. Les textes en japonais et en anglais comportent aussi plusieurs erreurs linguistiques, relevées notamment par le média indépendant russe Agentstvo (cité par franceinfo).",
-          "reflexe": 1
-        },
-        {
-          "texte": "La date peut aussi servir d’indice, parmi d’autres. Le texte situe l’appel le 16 octobre 2026. Selon TF1 Info, l’agenda en ligne d’Emmanuel Macron ne mentionne aucun appel avec Andy Burnham ce jour-là, et ce dernier était en déplacement en Écosse. Ces éléments ne prouvent pas à eux seuls que le texte est faux, mais ils s’ajoutent aux autres indices."
-        },
-        {
-          "texte": "Plusieurs sites en parlent, mais ils ne sont pas indépendants. Selon franceinfo, le fait que des médias étrangers reprennent le faux document lui donne une apparence de crédibilité, pour qu’il soit ensuite cité depuis la Russie. Voir plusieurs sites répéter une info ne prouve pas qu’elle a été confirmée : regarde s’ils citent une source d’origine.",
+          "texte": "Le détail n’existe pas sur le vitrail. Selon franceinfo, la photo a été modifiée par un outil d’intelligence artificielle au moment du recadrage, un dysfonctionnement appelé « hallucination ». La Tribune de l’Art, elle, reste prudente : selon son addendum, l’image était « légèrement différente sans doute à cause d’une modification IA ». Selon 20 Minutes, l’image retouchée déforme un motif au-dessus de la tête de la Vierge, et aucun serpent n’apparaît sur le vitrail. Comparer avec d’autres photos du même vitrail, venues d’autres sources, aide à repérer ce genre d’écart.",
           "reflexe": 6
+        },
+        {
+          "texte": "Une correction circule moins vite que l’image. Le site a publié une précision le 7 décembre, mais selon 20 Minutes, « c’est trop tard » : l’image déformée continue d’être partagée. Toujours selon 20 Minutes, quand les vraies photos montrent l’absence de serpent, certains affirment que le symbole aurait été caché pour n’être compris que par des « initiés ». Selon 20 Minutes, la théorie d’une ressemblance entre la Vierge et une disciple de la secte de Charles Manson repose notamment sur la paréidolie, ce phénomène qui pousse à reconnaître des visages familiers dans des formes abstraites."
+        },
+        {
+          "texte": "Des mots qui poussent à réagir. « Blasphème », vitraux « sataniques » : ces termes, relevés par franceinfo et 20 Minutes, poussent à réagir vite, avant de vérifier.",
+          "reflexe": 4
+        },
+        {
+          "texte": "Un avis sur l’œuvre n’est pas un fait. Trouver ces vitraux beaux ou laids, ou regretter le remplacement des anciens, relève de l’opinion : La Tribune de l’Art écrit d’ailleurs que l’erreur sur la photo « ne modifie en rien » son constat. Dire qu’un serpent sort de la bouche de la Vierge est en revanche un fait vérifiable, et les vérifications de franceinfo et de 20 Minutes montrent qu’il ne correspond pas au vitrail.",
+          "reflexe": 7
         }
       ]
     },
     "sources": [
       {
-        "nom": "franceinfo",
-        "titre": "On a retracé l’itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
-        "date": "4 décembre 2026",
-        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html"
+        "nom": "franceinfo (Vrai ou faux)",
+        "titre": "Un serpent sort-il vraiment de la bouche de la Vierge Marie dans les nouveaux vitraux de Notre-Dame-de-Paris ?",
+        "date": "11 décembre 2026",
+        "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-un-serpent-sort-il-vraiment-de-la-bouche-de-la-vierge-marie-dans-les-nouveaux-vitraux-de-notre-dame-de-paris_8302215.html"
       },
       {
-        "nom": "TF1 Info (rubrique VÉRIF’)",
-        "titre": "Fausse écoute Emmanuel Macron - Andy Burnham : un document douteux, révélateur des réseaux de propagande prorusse",
-        "date": "4 décembre 2026, mis à jour le 5 décembre",
-        "url": "https://www.tf1info.fr/international/verif-fausse-ecoute-emmanuel-macron-andy-burnham-un-document-douteux-revelateur-des-reseaux-de-propagande-prorusse-2479698.html"
+        "nom": "20 Minutes (rubrique Fake Off)",
+        "titre": "« Des vitraux sataniques » à Notre-Dame de Paris ? Les théories complotistes les plus folles",
+        "date": "13 décembre 2026",
+        "url": "https://www.20minutes.fr/societe/4269211-20261213-vitraux-sataniques-dame-paris-theories-complotistes-plus-folles"
+      },
+      {
+        "nom": "La Tribune de l’Art (source de l’image, avec sa correction)",
+        "titre": "Vitraux de Notre-Dame : une exclusivité dont nous nous serions bien passé",
+        "date": "3 décembre 2026, addendum du 7 décembre",
+        "url": "https://www.latribunedelart.com/vitraux-de-notre-dame-une-exclusivite-dont-nous-nous-serions-bien-passe?lang=fr"
+      },
+      {
+        "nom": "Ville de Paris",
+        "titre": "Notre-Dame de Paris : les six vitraux contemporains",
+        "date": "mis à jour le 7 décembre 2026",
+        "url": "https://www.paris.fr/pages/les-travaux-de-notre-dame-de-paris-23676"
       }
     ]
   },
-  "archives": [],
+  "archives": [
+    {
+      "semaine": "Semaine du 7 décembre 2026",
+      "titre": "Une fausse « conversation » entre Emmanuel Macron et Andy Burnham",
+      "resume": "Un texte présenté comme la transcription d’un appel entre le président français et le Premier ministre britannique a beaucoup circulé début décembre. Des vérifications de franceinfo et de TF1 Info montrent qu’il ne tient pas ; Paris et Londres le démentent. Voici d’où il vient et ce qui a été relevé.",
+      "sources": [
+        {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html"
+        },
+        {
+          "nom": "TF1 Info (rubrique VÉRIF’)",
+          "url": "https://www.tf1info.fr/international/verif-fausse-ecoute-emmanuel-macron-andy-burnham-un-document-douteux-revelateur-des-reseaux-de-propagande-prorusse-2479698.html"
+        }
+      ]
+    }
+  ],
   "kicker": "Chaque semaine",
   "en_preparation": "Prochaine édition en préparation"
 }

@@ -313,11 +313,16 @@ check('v5.3.1 : « chaque semaine » n’apparaît qu’une fois au plus dans la
 check('v5.3.1 : ligne « Prochaine édition en préparation » cachée par défaut (hidden) avec date ISO', /<p class="cas-preparation" data-redige-le="\d{4}-\d{2}-\d{2}" hidden>/.test(bloc));
 const st = app.isEditionStale;
 check('v5.3.1 : isEditionStale — 8 jours non, 11 jours oui, date invalide non', !!st && st('2026-12-08', new Date(2026, 11, 16), 10) === false && st('2026-12-08', new Date(2026, 11, 19, 12), 10) === true && st('n/a', new Date(), 10) === false);
-check('v5.3.1 : chapô sans opposition Paris/Moscou, cite les vérifications', /franceinfo et de TF1 Info/.test(ed531.chapo) && !/Moscou|Kremlin/.test(ed531.chapo));
-check('v5.3.1 : erreurs linguistiques attribuées à Agentstvo (cité par franceinfo)', /erreurs linguistiques, relevées notamment par le média indépendant russe Agentstvo \(cité par franceinfo\)/.test(blocTxt) && !/franceinfo relève aussi des erreurs/.test(blocTxt));
-check('v5.3.1 : plus de lien vers le réflexe 2 ; argument de date présenté comme un indice', !/#reflexe-2/.test(bloc) && /indice/.test(ed531.deforme.points[1].texte));
-check('v5.3.1 : « Telegra.ph » écrit en clair', /Telegra\.ph/.test(blocTxt) && !/\bTelegraph\b/.test(blocTxt));
-check('v5.3.1 : chiffres Telegram des deux sources, chacun attribué', /1 900[^<]*Agentstvo, cité par franceinfo/.test(bloc) && /1 200[^<]*TF1 Info[^<]*Visibrain/.test(bloc));
+/* Contrôles propres à l’édition du 7 décembre 2026 (Macron–Burnham) : actifs seulement tant qu’elle est l’édition en cours ; ensuite, on vérifie qu’elle est bien archivée. */
+if (/Burnham/.test(ed531.titre)) {
+  check('v5.3.1 : chapô sans opposition Paris/Moscou, cite les vérifications', /franceinfo et de TF1 Info/.test(ed531.chapo) && !/Moscou|Kremlin/.test(ed531.chapo));
+  check('v5.3.1 : erreurs linguistiques attribuées à Agentstvo (cité par franceinfo)', /erreurs linguistiques, relevées notamment par le média indépendant russe Agentstvo \(cité par franceinfo\)/.test(blocTxt) && !/franceinfo relève aussi des erreurs/.test(blocTxt));
+  check('v5.3.1 : plus de lien vers le réflexe 2 ; argument de date présenté comme un indice', !/#reflexe-2/.test(bloc) && /indice/.test(ed531.deforme.points[1].texte));
+  check('v5.3.1 : « Telegra.ph » écrit en clair', /Telegra\.ph/.test(blocTxt) && !/\bTelegraph\b/.test(blocTxt));
+  check('v5.3.1 : chiffres Telegram des deux sources, chacun attribué', /1 900[^<]*Agentstvo, cité par franceinfo/.test(bloc) && /1 200[^<]*TF1 Info[^<]*Visibrain/.test(bloc));
+} else {
+  check('v5.3.1 : édition du 7 décembre 2026 (Macron–Burnham) rangée dans les archives', semaine.archives.some(a => a.semaine === 'Semaine du 7 décembre 2026' && /Burnham/.test(a.titre)));
+}
 
 
 /* Téléphone de l’hébergeur (ajouté à la demande de Nicolas, 9 décembre 2026) */
